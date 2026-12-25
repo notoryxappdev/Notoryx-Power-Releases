@@ -11,7 +11,7 @@ Get the latest version from the [Releases page](https://github.com/notoryxappdev
 You need Python 3.11 or newer. Download the `.whl` file, then:
 
 ```bash
-python3 -m pip install notoryx_power-0.1.0a2-py3-none-any.whl
+python3 -m pip install notoryx_power-0.1.0a3-py3-none-any.whl
 ```
 
 ## Check a download

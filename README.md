@@ -22,6 +22,4 @@ Put `SHA256SUMS` in the same folder as both files, then:
 shasum -a 256 -c SHA256SUMS
 ```
 
-Source code and documentation: [notoryxappdev/Notoryx-Power](https://github.com/notoryxappdev/Notoryx-Power)
-
 License: Apache 2.0, see [LICENSE](LICENSE).
